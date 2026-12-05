@@ -2,8 +2,8 @@
 
 An end-to-end Business Intelligence and data-quality auditing prototype built in **Microsoft Power BI (Power Query & DAX)** using the **TheLook E-Commerce** dataset (6 relational tables) to guide commercial prioritization, inventory review, and fulfillment investigation across **$2.72M in completed sales**.
 
-> **Project Artifacts:** [Full Technical Report (PDF)](./E-Commerce%20Sales,%20Inventory,%20and%20Fulfillment%20Performance%20Business%20Intelligence%20Solution.pdf) · [Executive Presentation Deck (PDF)](./GROUP%205%20-%20STERLING%20MATRIX%20-%20BI.pdf)
-
+> **Project Artifacts:** [![Technical Report](https://img.shields.io/badge/Read_Full_Report-PDF-1E1B4B?style=for-the-badge&logo=adobeacrobatreader&logoColor=A78BFA)](./Technical_Report.pdf)
+[![Executive Deck](https://img.shields.io/badge/Executive_Slide_Deck-PDF-4F46E5?style=for-the-badge&logo=googleslides&logoColor=white)](./Presentation_Deck.pdf)
 ---
 
 ## Dashboard Prototype Previews
@@ -32,7 +32,7 @@ An end-to-end Business Intelligence and data-quality auditing prototype built in
 ## BI Architecture & Execution Workflow
 
 ### 6-Layer BI Architecture
-![Proposed BI Architecture](01_bi_architecture.png)
+![Proposed BI Architecture](01_bi_architecture.jpg)
 
 ### 10-Step BI Roadmap
 ![BI Roadmap](02_bi_roadmap.png)
