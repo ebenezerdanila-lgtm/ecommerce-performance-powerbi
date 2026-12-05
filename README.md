@@ -9,8 +9,8 @@
 ![DAX](https://img.shields.io/badge/DAX_Measures-0D0D1F?style=for-the-badge&logo=databricks&logoColor=A78BFA)
 ![Data Modeling](https://img.shields.io/badge/Star_Schema_(6_Tables)-4F46E5?style=for-the-badge)
 
-[![Technical Report](https://img.shields.io/badge/Read_Full_Report-PDF-1E1B4B?style=for-the-badge&logo=adobeacrobatreader&logoColor=A78BFA)](./E-Commerce%20Sales,%20Inventory,%20and%20Fulfillment%20Performance%20Business%20Intelligence%20Solution.pdf)
-[![Executive Deck](https://img.shields.io/badge/Executive_Slide_Deck-PDF-4F46E5?style=for-the-badge&logo=googleslides&logoColor=white)](./GROUP%205%20-%20STERLING%20MATRIX%20-%20BI.pdf)
+[![Technical Report](https://img.shields.io/badge/Read_Full_Report-PDF-1E1B4B?style=for-the-badge&logo=adobeacrobatreader&logoColor=A78BFA)](./Technical_Report.pdf)
+[![Executive Deck](https://img.shields.io/badge/Executive_Slide_Deck-PDF-4F46E5?style=for-the-badge&logo=googleslides&logoColor=white)](./Presentation_Deck.pdf)
 
 </div>
 
